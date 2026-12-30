@@ -1,68 +1,68 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T11:10:17Z",
+  "generated_at": "2026-12-30T10:51:19Z",
   "totals": {
-    "crates_io": 55828,
-    "pypi_without_mirrors": 9921,
-    "pypi_with_mirrors": 27431,
-    "npm": 28800,
-    "github_release_assets": 2158,
+    "crates_io": 57096,
+    "pypi_without_mirrors": 10177,
+    "pypi_with_mirrors": 27713,
+    "npm": 29834,
+    "github_release_assets": 2241,
     "crates_io_reverse_dependencies": 0
   },
   "crates": [
     {
       "name": "cadkit",
-      "downloads": 2514,
-      "recent_90d": 2514,
+      "downloads": 2704,
+      "recent_90d": 2681,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-core",
-      "downloads": 17679,
-      "recent_90d": 17679,
+      "downloads": 18073,
+      "recent_90d": 18073,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-dwg",
-      "downloads": 14805,
-      "recent_90d": 14805,
+      "downloads": 15074,
+      "recent_90d": 15074,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-dgn",
-      "downloads": 2285,
-      "recent_90d": 2285,
+      "downloads": 2303,
+      "recent_90d": 2275,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-dxf",
-      "downloads": 15677,
-      "recent_90d": 15677,
+      "downloads": 16065,
+      "recent_90d": 16065,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-gml",
-      "downloads": 1218,
-      "recent_90d": 1218,
+      "downloads": 1224,
+      "recent_90d": 1196,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-geom",
-      "downloads": 545,
-      "recent_90d": 545,
+      "downloads": 547,
+      "recent_90d": 547,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
     {
       "name": "cadkit-scene",
-      "downloads": 436,
-      "recent_90d": 436,
+      "downloads": 437,
+      "recent_90d": 437,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
@@ -76,7 +76,7 @@
     {
       "name": "cadkit-cli",
       "downloads": 254,
-      "recent_90d": 254,
+      "recent_90d": 234,
       "max_version": "0.5.8",
       "reverse_dependencies": 0
     },
@@ -90,21 +90,21 @@
   ],
   "pypi": {
     "package": "pycadkit",
-    "last_day": 184,
-    "last_week": 953,
-    "last_month": 3619,
+    "last_day": 256,
+    "last_week": 1042,
+    "last_month": 3845,
     "os_without_mirrors": {
-      "Linux": 2129,
-      "Darwin": 458,
-      "Windows": 684,
+      "Linux": 2306,
+      "Darwin": 476,
+      "Windows": 732,
       "other": 0,
-      "null": 6650
+      "null": 6663
     }
   },
   "npm": {
     "package": "cadkit-wasm",
-    "last_week": 4093,
-    "last_month": 18973
+    "last_week": 4405,
+    "last_month": 19768
   },
   "github": {
     "repo": "TNYCL/cadkit",
@@ -116,7 +116,7 @@
       {
         "tag": "v0.5.8",
         "asset": "SHA256SUMS",
-        "downloads": 64
+        "downloads": 67
       },
       {
         "tag": "v0.5.8",
@@ -126,7 +126,7 @@
       {
         "tag": "v0.5.8",
         "asset": "cadkit-aarch64-unknown-linux-musl.tar.gz",
-        "downloads": 15
+        "downloads": 17
       },
       {
         "tag": "v0.5.8",
@@ -156,7 +156,7 @@
       {
         "tag": "v0.5.8",
         "asset": "cadkit-wasm-0.5.8.tgz",
-        "downloads": 72
+        "downloads": 81
       },
       {
         "tag": "v0.5.8",
@@ -166,12 +166,12 @@
       {
         "tag": "v0.5.8",
         "asset": "cadkit-x86_64-pc-windows-msvc.zip",
-        "downloads": 69
+        "downloads": 74
       },
       {
         "tag": "v0.5.8",
         "asset": "cadkit-x86_64-unknown-linux-musl.tar.gz",
-        "downloads": 43
+        "downloads": 44
       },
       {
         "tag": "v0.5.8",
@@ -186,7 +186,7 @@
       {
         "tag": "v0.5.8",
         "asset": "pycadkit-0.5.8-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
-        "downloads": 3
+        "downloads": 8
       },
       {
         "tag": "v0.5.8",
@@ -531,7 +531,7 @@
       {
         "tag": "v0.5.4",
         "asset": "cadkit-x86_64-unknown-linux-musl.tar.gz",
-        "downloads": 586
+        "downloads": 640
       },
       {
         "tag": "v0.5.4",
@@ -616,7 +616,7 @@
       {
         "tag": "v0.5.3",
         "asset": "cadkit-x86_64-pc-windows-msvc.zip",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "tag": "v0.5.3",
@@ -746,7 +746,7 @@
       {
         "tag": "v0.5.1",
         "asset": "SHA256SUMS",
-        "downloads": 4
+        "downloads": 7
       },
       {
         "tag": "v0.5.1",
@@ -2460,7 +2460,11 @@
       ],
       [
         "2026-12-29",
-        645
+        1434
+      ],
+      [
+        "2026-12-30",
+        512
       ]
     ],
     "pypi_without_mirrors": [
@@ -2819,6 +2823,10 @@
       [
         "2026-12-28",
         184
+      ],
+      [
+        "2026-12-29",
+        256
       ]
     ],
     "npm": [
@@ -3180,6 +3188,10 @@
       ],
       [
         "2026-12-29",
+        1034
+      ],
+      [
+        "2026-12-30",
         0
       ]
     ],
@@ -3331,31 +3343,31 @@
   "sources": {
     "crates_io": {
       "ok": true,
-      "fetched_at": "2026-12-29T11:10:17Z",
+      "fetched_at": "2026-12-30T10:51:19Z",
       "error": null,
-      "last_success_at": "2026-12-29T11:10:17Z"
+      "last_success_at": "2026-12-30T10:51:19Z"
     },
     "pypi": {
       "ok": true,
-      "fetched_at": "2026-12-29T11:10:17Z",
+      "fetched_at": "2026-12-30T10:51:19Z",
       "error": null,
-      "last_success_at": "2026-12-29T11:10:17Z"
+      "last_success_at": "2026-12-30T10:51:19Z"
     },
     "npm": {
       "ok": true,
-      "fetched_at": "2026-12-29T11:10:17Z",
+      "fetched_at": "2026-12-30T10:51:19Z",
       "error": null,
-      "last_success_at": "2026-12-29T11:10:17Z"
+      "last_success_at": "2026-12-30T10:51:19Z"
     },
     "github": {
       "ok": true,
-      "fetched_at": "2026-12-29T11:10:17Z",
+      "fetched_at": "2026-12-30T10:51:19Z",
       "error": null,
-      "last_success_at": "2026-12-29T11:10:17Z"
+      "last_success_at": "2026-12-30T10:51:19Z"
     },
     "github_traffic": {
       "ok": false,
-      "fetched_at": "2026-12-29T11:10:17Z",
+      "fetched_at": "2026-12-30T10:51:19Z",
       "error": "skipped: TRAFFIC_TOKEN is not set",
       "skipped": true,
       "last_success_at": "2026-11-16T15:42:37Z"
